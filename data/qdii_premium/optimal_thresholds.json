@@ -1,0 +1,21 @@
+{
+  "optimized_for": "eastmoney_em_aligned_excluding_overfit",
+  "fee_assumption_pct_per_side": 0.1,
+  "updated_at": "2026-06-18T17:00:24",
+  "funds": {
+    "159660": {
+      "name": "汇添富纳指100",
+      "buy_th": 0.0,
+      "sell_th": 9.25,
+      "strat_ret_full": 252.06,
+      "bh_ret_full": 144.84,
+      "excess_full": 107.22,
+      "trades": 3,
+      "win_rate": 100.0,
+      "avg_hold_days": 206.3,
+      "buy_zone_pct": 24.0,
+      "sell_zone_pct": 4.6,
+      "period": "2023-04-17 ~ 2026-06-17"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "strategy_mode": "profit_guard",
+  "min_profit_pct": 0.2,
+  "fee_assumption_pct_per_side": 0.1,
+  "updated_at": "2026-06-18T15:33:47",
+  "funds": {
+    "513870": {
+      "name": "纳指ETF富国",
+      "buy_th": 0.0,
+      "sell_th": 8.25,
+      "min_profit_pct": 0.2,
+      "strat_ret_full": 203.41,
+      "win_rate": 100.0,
+      "trades": 3,
+      "loss_trades": 0,
+      "period": "2023-11-02 ~ 2026-06-17"
+    },
+    "513390": {
+      "name": "纳指100ETF",
+      "buy_th": 0.0,
+      "sell_th": 9.25,
+      "min_profit_pct": 0.2,
+      "strat_ret_full": 303.29,
+      "win_rate": 100.0,
+      "trades": 3,
+      "loss_trades": 0,
+      "period": "2023-05-08 ~ 2026-06-17"
+    },
+    "513110": {
+      "name": "纳斯达克100ETF",
+      "buy_th": 0.0,
+      "sell_th": 7.25,
+      "min_profit_pct": 0.2,
+      "strat_ret_full": 231.85,
+      "win_rate": 100.0,
+      "trades": 3,
+      "loss_trades": 0,
+      "period": "2023-03-20 ~ 2026-06-17"
+    },
+    "159501": {
+      "name": "嘉实纳斯达克",
+      "buy_th": 0.0,
+      "sell_th": 7.0,
+      "min_profit_pct": 0.2,
+      "strat_ret_full": 151.56,
+      "win_rate": 100.0,
+      "trades": 3,
+      "loss_trades": 0,
+      "period": "2023-06-14 ~ 2026-06-17"
+    },
+    "159660": {
+      "name": "汇添富纳指100",
+      "buy_th": 0.0,
+      "sell_th": 9.25,
+      "min_profit_pct": 0.2,
+      "strat_ret_full": 252.06,
+      "win_rate": 100.0,
+      "trades": 3,
+      "loss_trades": 0,
+      "period": "2023-04-17 ~ 2026-06-17"
+    },
+    "159941": {
+      "name": "广发纳指100",
+      "buy_th": 0.75,
+      "sell_th": 8.25,
+      "min_profit_pct": 0.2,
+      "strat_ret_full": 132.87,
+      "win_rate": 85.7,
+      "trades": 7,
+      "loss_trades": 1,
+      "period": "2018-03-20 ~ 2026-06-17"
+    },
+    "161128": {
+      "name": "标普科技LOF",
+      "buy_th": 0.25,
+      "sell_th": 8.5,
+      "min_profit_pct": 0.2,
+      "strat_ret_full": 880.36,
+      "win_rate": 100.0,
+      "trades": 7,
+      "loss_trades": 0,
+      "period": "2018-03-07 ~ 2026-06-17"
+    },
+    "159509": {
+      "name": "纳指科技ETF",
+      "buy_th": 4.25,
+      "sell_th": 12.0,
+      "min_profit_pct": 0.2,
+      "strat_ret_full": 178.28,
+      "win_rate": 100.0,
+      "trades": 6,
+      "loss_trades": 0,
+      "period": "2023-08-08 ~ 2026-06-17"
+    },
+    "513100": {
+      "name": "纳指ETF",
+      "buy_th": 2.5,
+      "sell_th": 12.75,
+      "min_profit_pct": 0.2,
+      "strat_ret_full": 42.7,
+      "win_rate": 75.0,
+      "trades": 4,
+      "loss_trades": 1,
+      "period": "2018-03-19 ~ 2026-06-17"
+    },
+    "513500": {
+      "name": "标普500ETF",
+      "buy_th": 0.5,
+      "sell_th": 8.0,
+      "min_profit_pct": 0.2,
+      "strat_ret_full": 165.28,
+      "win_rate": 100.0,
+      "trades": 6,
+      "loss_trades": 0,
+      "period": "2018-03-19 ~ 2026-06-17"
+    },
+    "159612": {
+      "name": "国泰标普500",
+      "buy_th": 3.75,
+      "sell_th": 7.0,
+      "min_profit_pct": 0.2,
+      "strat_ret_full": 225.64,
+      "win_rate": 100.0,
+      "trades": 9,
+      "loss_trades": 0,
+      "period": "2022-05-20 ~ 2026-06-17"
+    },
+    "159655": {
+      "name": "华夏标普500",
+      "buy_th": 0.0,
+      "sell_th": 7.25,
+      "min_profit_pct": 0.2,
+      "strat_ret_full": 166.42,
+      "win_rate": 100.0,
+      "trades": 5,
+      "loss_trades": 0,
+      "period": "2022-10-25 ~ 2026-06-17"
+    },
+    "161125": {
+      "name": "标普500LOF",
+      "buy_th": 1.0,
+      "sell_th": 3.0,
+      "min_profit_pct": 0.2,
+      "strat_ret_full": 365.53,
+      "win_rate": 100.0,
+      "trades": 16,
+      "loss_trades": 0,
+      "period": "2018-03-15 ~ 2026-06-17"
+    }
+  }
+}

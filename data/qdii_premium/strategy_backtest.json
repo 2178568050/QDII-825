@@ -1,0 +1,6739 @@
+[
+  {
+    "code": "159660",
+    "name": "汇添富纳指100",
+    "total_days": 767,
+    "period": "2023-04-17 ~ 2026-06-17",
+    "recent_period": "2023-04-17 ~ 2026-06-17",
+    "premium_stats": {
+      "mean": 2.11,
+      "min": -8.39,
+      "max": 17.57,
+      "pct_le_2": 64.3,
+      "pct_ge_8": 7.4,
+      "pct_ge_10": 3.0
+    },
+    "user_strategy_2_10_recent": {
+      "trades": 3,
+      "win_rate": 100.0,
+      "avg_hold_days": 221.0,
+      "avg_trade_ret": 45.85,
+      "strat_ret": 197.06,
+      "bh_ret": 144.84,
+      "excess": 52.22,
+      "last_trades": [
+        {
+          "buy": "2023-04-17",
+          "sell": "2024-12-31",
+          "buy_prem": -0.43,
+          "sell_prem": 10.19,
+          "ret_pct": 82.08,
+          "days": 415
+        },
+        {
+          "buy": "2025-02-13",
+          "sell": "2025-10-29",
+          "buy_prem": 1.19,
+          "sell_prem": 10.21,
+          "ret_pct": 27.46,
+          "days": 173
+        },
+        {
+          "buy": "2026-02-02",
+          "sell": "2026-06-01",
+          "buy_prem": 0.77,
+          "sell_prem": 11.27,
+          "ret_pct": 28.0,
+          "days": 75
+        }
+      ]
+    },
+    "user_strategy_2_10_full": {
+      "trades": 3,
+      "win_rate": 100.0,
+      "avg_hold_days": 221.0,
+      "avg_trade_ret": 45.85,
+      "strat_ret": 197.06,
+      "bh_ret": 144.84,
+      "excess": 52.22,
+      "last_trades": [
+        {
+          "buy": "2023-04-17",
+          "sell": "2024-12-31",
+          "buy_prem": -0.43,
+          "sell_prem": 10.19,
+          "ret_pct": 82.08,
+          "days": 415
+        },
+        {
+          "buy": "2025-02-13",
+          "sell": "2025-10-29",
+          "buy_prem": 1.19,
+          "sell_prem": 10.21,
+          "ret_pct": 27.46,
+          "days": 173
+        },
+        {
+          "buy": "2026-02-02",
+          "sell": "2026-06-01",
+          "buy_prem": 0.77,
+          "sell_prem": 11.27,
+          "ret_pct": 28.0,
+          "days": 75
+        }
+      ]
+    },
+    "best_max_return_full": {
+      "buy_th": 0.5,
+      "sell_th": 3.75,
+      "trades": 14,
+      "win_rate": 100.0,
+      "avg_hold_days": 37.5,
+      "avg_trade_ret": 11.91,
+      "strat_ret": 326.89,
+      "strat_ret_gross": 339.02,
+      "bh_ret": 144.84,
+      "excess": 182.05,
+      "trade_details": [
+        {
+          "buy": "2023-04-17",
+          "sell": "2024-04-15",
+          "buy_prem": -0.43,
+          "sell_prem": 4.34,
+          "ret_pct": 43.64,
+          "days": 240
+        },
+        {
+          "buy": "2024-04-23",
+          "sell": "2024-07-11",
+          "buy_prem": 0.21,
+          "sell_prem": 5.23,
+          "ret_pct": 21.98,
+          "days": 53
+        },
+        {
+          "buy": "2024-07-31",
+          "sell": "2024-08-01",
+          "buy_prem": 0.34,
+          "sell_prem": 4.94,
+          "ret_pct": 2.51,
+          "days": 1
+        },
+        {
+          "buy": "2024-08-05",
+          "sell": "2024-12-18",
+          "buy_prem": -1.59,
+          "sell_prem": 7.18,
+          "ret_pct": 30.51,
+          "days": 90
+        },
+        {
+          "buy": "2025-02-28",
+          "sell": "2025-03-03",
+          "buy_prem": -0.09,
+          "sell_prem": 4.82,
+          "ret_pct": 2.14,
+          "days": 1
+        },
+        {
+          "buy": "2025-03-12",
+          "sell": "2025-03-28",
+          "buy_prem": -0.06,
+          "sell_prem": 4.32,
+          "ret_pct": 2.54,
+          "days": 12
+        },
+        {
+          "buy": "2025-03-31",
+          "sell": "2025-04-03",
+          "buy_prem": 0.2,
+          "sell_prem": 4.8,
+          "ret_pct": 0.07,
+          "days": 3
+        },
+        {
+          "buy": "2025-04-07",
+          "sell": "2025-04-08",
+          "buy_prem": -6.45,
+          "sell_prem": 5.13,
+          "ret_pct": 3.52,
+          "days": 1
+        },
+        {
+          "buy": "2025-04-09",
+          "sell": "2025-04-10",
+          "buy_prem": -8.39,
+          "sell_prem": 5.42,
+          "ret_pct": 9.98,
+          "days": 1
+        },
+        {
+          "buy": "2025-04-24",
+          "sell": "2025-10-09",
+          "buy_prem": -0.16,
+          "sell_prem": 4.06,
+          "ret_pct": 31.7,
+          "days": 110
+        },
+        {
+          "buy": "2025-10-17",
+          "sell": "2025-10-22",
+          "buy_prem": 0.39,
+          "sell_prem": 5.16,
+          "ret_pct": 5.14,
+          "days": 3
+        },
+        {
+          "buy": "2026-03-04",
+          "sell": "2026-03-06",
+          "buy_prem": 0.47,
+          "sell_prem": 4.55,
+          "ret_pct": 2.22,
+          "days": 2
+        },
+        {
+          "buy": "2026-03-23",
+          "sell": "2026-03-26",
+          "buy_prem": -0.36,
+          "sell_prem": 4.3,
+          "ret_pct": 1.93,
+          "days": 3
+        },
+        {
+          "buy": "2026-03-31",
+          "sell": "2026-04-08",
+          "buy_prem": -0.29,
+          "sell_prem": 4.49,
+          "ret_pct": 8.8,
+          "days": 5
+        }
+      ],
+      "buy_zone_pct": 36.0,
+      "sell_zone_pct": 20.2,
+      "overfit": false,
+      "overfit_reason": "",
+      "min_profit_pct": 0.0,
+      "loss_trades": 0
+    },
+    "best_practical_full": {
+      "buy_th": 0.0,
+      "sell_th": 9.25,
+      "trades": 3,
+      "win_rate": 100.0,
+      "avg_hold_days": 206.3,
+      "avg_trade_ret": 54.12,
+      "strat_ret": 252.06,
+      "strat_ret_gross": 254.18,
+      "bh_ret": 144.84,
+      "excess": 107.22,
+      "trade_details": [
+        {
+          "buy": "2023-04-17",
+          "sell": "2024-12-25",
+          "buy_prem": -0.43,
+          "sell_prem": 9.29,
+          "ret_pct": 87.39,
+          "days": 411
+        },
+        {
+          "buy": "2025-02-28",
+          "sell": "2025-10-29",
+          "buy_prem": -0.09,
+          "sell_prem": 10.21,
+          "ret_pct": 36.19,
+          "days": 162
+        },
+        {
+          "buy": "2026-03-23",
+          "sell": "2026-06-01",
+          "buy_prem": -0.36,
+          "sell_prem": 11.27,
+          "ret_pct": 38.79,
+          "days": 46
+        }
+      ],
+      "buy_zone_pct": 24.0,
+      "sell_zone_pct": 4.6,
+      "overfit": false,
+      "overfit_reason": "",
+      "min_profit_pct": 0.0,
+      "loss_trades": 0
+    },
+    "best_max_return_recent_3y": {
+      "buy_th": 0.5,
+      "sell_th": 3.75,
+      "trades": 14,
+      "win_rate": 100.0,
+      "avg_hold_days": 37.5,
+      "avg_trade_ret": 11.91,
+      "strat_ret": 326.89,
+      "strat_ret_gross": 339.02,
+      "bh_ret": 144.84,
+      "excess": 182.05,
+      "trade_details": [
+        {
+          "buy": "2023-04-17",
+          "sell": "2024-04-15",
+          "buy_prem": -0.43,
+          "sell_prem": 4.34,
+          "ret_pct": 43.64,
+          "days": 240
+        },
+        {
+          "buy": "2024-04-23",
+          "sell": "2024-07-11",
+          "buy_prem": 0.21,
+          "sell_prem": 5.23,
+          "ret_pct": 21.98,
+          "days": 53
+        },
+        {
+          "buy": "2024-07-31",
+          "sell": "2024-08-01",
+          "buy_prem": 0.34,
+          "sell_prem": 4.94,
+          "ret_pct": 2.51,
+          "days": 1
+        },
+        {
+          "buy": "2024-08-05",
+          "sell": "2024-12-18",
+          "buy_prem": -1.59,
+          "sell_prem": 7.18,
+          "ret_pct": 30.51,
+          "days": 90
+        },
+        {
+          "buy": "2025-02-28",
+          "sell": "2025-03-03",
+          "buy_prem": -0.09,
+          "sell_prem": 4.82,
+          "ret_pct": 2.14,
+          "days": 1
+        },
+        {
+          "buy": "2025-03-12",
+          "sell": "2025-03-28",
+          "buy_prem": -0.06,
+          "sell_prem": 4.32,
+          "ret_pct": 2.54,
+          "days": 12
+        },
+        {
+          "buy": "2025-03-31",
+          "sell": "2025-04-03",
+          "buy_prem": 0.2,
+          "sell_prem": 4.8,
+          "ret_pct": 0.07,
+          "days": 3
+        },
+        {
+          "buy": "2025-04-07",
+          "sell": "2025-04-08",
+          "buy_prem": -6.45,
+          "sell_prem": 5.13,
+          "ret_pct": 3.52,
+          "days": 1
+        },
+        {
+          "buy": "2025-04-09",
+          "sell": "2025-04-10",
+          "buy_prem": -8.39,
+          "sell_prem": 5.42,
+          "ret_pct": 9.98,
+          "days": 1
+        },
+        {
+          "buy": "2025-04-24",
+          "sell": "2025-10-09",
+          "buy_prem": -0.16,
+          "sell_prem": 4.06,
+          "ret_pct": 31.7,
+          "days": 110
+        },
+        {
+          "buy": "2025-10-17",
+          "sell": "2025-10-22",
+          "buy_prem": 0.39,
+          "sell_prem": 5.16,
+          "ret_pct": 5.14,
+          "days": 3
+        },
+        {
+          "buy": "2026-03-04",
+          "sell": "2026-03-06",
+          "buy_prem": 0.47,
+          "sell_prem": 4.55,
+          "ret_pct": 2.22,
+          "days": 2
+        },
+        {
+          "buy": "2026-03-23",
+          "sell": "2026-03-26",
+          "buy_prem": -0.36,
+          "sell_prem": 4.3,
+          "ret_pct": 1.93,
+          "days": 3
+        },
+        {
+          "buy": "2026-03-31",
+          "sell": "2026-04-08",
+          "buy_prem": -0.29,
+          "sell_prem": 4.49,
+          "ret_pct": 8.8,
+          "days": 5
+        }
+      ],
+      "buy_zone_pct": 36.0,
+      "sell_zone_pct": 20.2,
+      "overfit": false,
+      "overfit_reason": "",
+      "min_profit_pct": 0.0,
+      "loss_trades": 0
+    },
+    "best_practical_recent_3y": {
+      "buy_th": 0.0,
+      "sell_th": 9.25,
+      "trades": 3,
+      "win_rate": 100.0,
+      "avg_hold_days": 206.3,
+      "avg_trade_ret": 54.12,
+      "strat_ret": 252.06,
+      "strat_ret_gross": 254.18,
+      "bh_ret": 144.84,
+      "excess": 107.22,
+      "trade_details": [
+        {
+          "buy": "2023-04-17",
+          "sell": "2024-12-25",
+          "buy_prem": -0.43,
+          "sell_prem": 9.29,
+          "ret_pct": 87.39,
+          "days": 411
+        },
+        {
+          "buy": "2025-02-28",
+          "sell": "2025-10-29",
+          "buy_prem": -0.09,
+          "sell_prem": 10.21,
+          "ret_pct": 36.19,
+          "days": 162
+        },
+        {
+          "buy": "2026-03-23",
+          "sell": "2026-06-01",
+          "buy_prem": -0.36,
+          "sell_prem": 11.27,
+          "ret_pct": 38.79,
+          "days": 46
+        }
+      ],
+      "buy_zone_pct": 24.0,
+      "sell_zone_pct": 4.6,
+      "overfit": false,
+      "overfit_reason": "",
+      "min_profit_pct": 0.0,
+      "loss_trades": 0
+    },
+    "trade_frequency_full": {
+      "hold_return_pct": 144.84,
+      "max_return_strategy": {
+        "buy_th": 0.5,
+        "sell_th": 3.75,
+        "trades": 14,
+        "win_rate": 100.0,
+        "avg_hold_days": 37.5,
+        "avg_trade_ret": 11.91,
+        "strat_ret": 326.89,
+        "strat_ret_gross": 339.02,
+        "bh_ret": 144.84,
+        "excess": 182.05,
+        "trade_details": [
+          {
+            "buy": "2023-04-17",
+            "sell": "2024-04-15",
+            "buy_prem": -0.43,
+            "sell_prem": 4.34,
+            "ret_pct": 43.64,
+            "days": 240
+          },
+          {
+            "buy": "2024-04-23",
+            "sell": "2024-07-11",
+            "buy_prem": 0.21,
+            "sell_prem": 5.23,
+            "ret_pct": 21.98,
+            "days": 53
+          },
+          {
+            "buy": "2024-07-31",
+            "sell": "2024-08-01",
+            "buy_prem": 0.34,
+            "sell_prem": 4.94,
+            "ret_pct": 2.51,
+            "days": 1
+          },
+          {
+            "buy": "2024-08-05",
+            "sell": "2024-12-18",
+            "buy_prem": -1.59,
+            "sell_prem": 7.18,
+            "ret_pct": 30.51,
+            "days": 90
+          },
+          {
+            "buy": "2025-02-28",
+            "sell": "2025-03-03",
+            "buy_prem": -0.09,
+            "sell_prem": 4.82,
+            "ret_pct": 2.14,
+            "days": 1
+          },
+          {
+            "buy": "2025-03-12",
+            "sell": "2025-03-28",
+            "buy_prem": -0.06,
+            "sell_prem": 4.32,
+            "ret_pct": 2.54,
+            "days": 12
+          },
+          {
+            "buy": "2025-03-31",
+            "sell": "2025-04-03",
+            "buy_prem": 0.2,
+            "sell_prem": 4.8,
+            "ret_pct": 0.07,
+            "days": 3
+          },
+          {
+            "buy": "2025-04-07",
+            "sell": "2025-04-08",
+            "buy_prem": -6.45,
+            "sell_prem": 5.13,
+            "ret_pct": 3.52,
+            "days": 1
+          },
+          {
+            "buy": "2025-04-09",
+            "sell": "2025-04-10",
+            "buy_prem": -8.39,
+            "sell_prem": 5.42,
+            "ret_pct": 9.98,
+            "days": 1
+          },
+          {
+            "buy": "2025-04-24",
+            "sell": "2025-10-09",
+            "buy_prem": -0.16,
+            "sell_prem": 4.06,
+            "ret_pct": 31.7,
+            "days": 110
+          },
+          {
+            "buy": "2025-10-17",
+            "sell": "2025-10-22",
+            "buy_prem": 0.39,
+            "sell_prem": 5.16,
+            "ret_pct": 5.14,
+            "days": 3
+          },
+          {
+            "buy": "2026-03-04",
+            "sell": "2026-03-06",
+            "buy_prem": 0.47,
+            "sell_prem": 4.55,
+            "ret_pct": 2.22,
+            "days": 2
+          },
+          {
+            "buy": "2026-03-23",
+            "sell": "2026-03-26",
+            "buy_prem": -0.36,
+            "sell_prem": 4.3,
+            "ret_pct": 1.93,
+            "days": 3
+          },
+          {
+            "buy": "2026-03-31",
+            "sell": "2026-04-08",
+            "buy_prem": -0.29,
+            "sell_prem": 4.49,
+            "ret_pct": 8.8,
+            "days": 5
+          }
+        ]
+      },
+      "best_with_min_trades": [
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.75,
+          "trades": 14,
+          "win_rate": 100.0,
+          "avg_hold_days": 37.5,
+          "avg_trade_ret": 11.91,
+          "strat_ret": 326.89,
+          "strat_ret_gross": 339.02,
+          "bh_ret": 144.84,
+          "excess": 182.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ],
+          "min_trades_req": 3
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.75,
+          "trades": 14,
+          "win_rate": 100.0,
+          "avg_hold_days": 37.5,
+          "avg_trade_ret": 11.91,
+          "strat_ret": 326.89,
+          "strat_ret_gross": 339.02,
+          "bh_ret": 144.84,
+          "excess": 182.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ],
+          "min_trades_req": 5
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.75,
+          "trades": 14,
+          "win_rate": 100.0,
+          "avg_hold_days": 37.5,
+          "avg_trade_ret": 11.91,
+          "strat_ret": 326.89,
+          "strat_ret_gross": 339.02,
+          "bh_ret": 144.84,
+          "excess": 182.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ],
+          "min_trades_req": 8
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.75,
+          "trades": 14,
+          "win_rate": 100.0,
+          "avg_hold_days": 37.5,
+          "avg_trade_ret": 11.91,
+          "strat_ret": 326.89,
+          "strat_ret_gross": 339.02,
+          "bh_ret": 144.84,
+          "excess": 182.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ],
+          "min_trades_req": 10
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.75,
+          "trades": 14,
+          "win_rate": 100.0,
+          "avg_hold_days": 37.5,
+          "avg_trade_ret": 11.91,
+          "strat_ret": 326.89,
+          "strat_ret_gross": 339.02,
+          "bh_ret": 144.84,
+          "excess": 182.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ],
+          "min_trades_req": 12
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.0,
+          "trades": 20,
+          "win_rate": 100.0,
+          "avg_hold_days": 24.1,
+          "avg_trade_ret": 7.94,
+          "strat_ret": 320.48,
+          "strat_ret_gross": 337.65,
+          "bh_ret": 144.84,
+          "excess": 175.63,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-08-24",
+              "buy_prem": -0.43,
+              "sell_prem": 3.2,
+              "ret_pct": 21.42,
+              "days": 88
+            },
+            {
+              "buy": "2023-08-25",
+              "sell": "2023-10-25",
+              "buy_prem": -1.18,
+              "sell_prem": 3.26,
+              "ret_pct": 0.09,
+              "days": 37
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-05-23",
+              "buy_prem": -0.02,
+              "sell_prem": 3.05,
+              "ret_pct": 3.46,
+              "days": 6
+            },
+            {
+              "buy": "2024-05-24",
+              "sell": "2024-06-20",
+              "buy_prem": 0.43,
+              "sell_prem": 3.72,
+              "ret_pct": 8.34,
+              "days": 18
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-09-30",
+              "buy_prem": -1.06,
+              "sell_prem": 3.12,
+              "ret_pct": 21.09,
+              "days": 100
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ],
+          "min_trades_req": 15
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.0,
+          "trades": 20,
+          "win_rate": 100.0,
+          "avg_hold_days": 24.1,
+          "avg_trade_ret": 7.94,
+          "strat_ret": 320.48,
+          "strat_ret_gross": 337.65,
+          "bh_ret": 144.84,
+          "excess": 175.63,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-08-24",
+              "buy_prem": -0.43,
+              "sell_prem": 3.2,
+              "ret_pct": 21.42,
+              "days": 88
+            },
+            {
+              "buy": "2023-08-25",
+              "sell": "2023-10-25",
+              "buy_prem": -1.18,
+              "sell_prem": 3.26,
+              "ret_pct": 0.09,
+              "days": 37
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-05-23",
+              "buy_prem": -0.02,
+              "sell_prem": 3.05,
+              "ret_pct": 3.46,
+              "days": 6
+            },
+            {
+              "buy": "2024-05-24",
+              "sell": "2024-06-20",
+              "buy_prem": 0.43,
+              "sell_prem": 3.72,
+              "ret_pct": 8.34,
+              "days": 18
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-09-30",
+              "buy_prem": -1.06,
+              "sell_prem": 3.12,
+              "ret_pct": 21.09,
+              "days": 100
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ],
+          "min_trades_req": 20
+        }
+      ],
+      "most_trades_near_90pct_max": {
+        "buy_th": 0.5,
+        "sell_th": 3.0,
+        "trades": 20,
+        "win_rate": 100.0,
+        "avg_hold_days": 24.1,
+        "avg_trade_ret": 7.94,
+        "strat_ret": 320.48,
+        "strat_ret_gross": 337.65,
+        "bh_ret": 144.84,
+        "excess": 175.63,
+        "trade_details": [
+          {
+            "buy": "2023-04-17",
+            "sell": "2023-08-24",
+            "buy_prem": -0.43,
+            "sell_prem": 3.2,
+            "ret_pct": 21.42,
+            "days": 88
+          },
+          {
+            "buy": "2023-08-25",
+            "sell": "2023-10-25",
+            "buy_prem": -1.18,
+            "sell_prem": 3.26,
+            "ret_pct": 0.09,
+            "days": 37
+          },
+          {
+            "buy": "2023-11-01",
+            "sell": "2024-04-12",
+            "buy_prem": -0.12,
+            "sell_prem": 3.49,
+            "ret_pct": 26.09,
+            "days": 108
+          },
+          {
+            "buy": "2024-04-23",
+            "sell": "2024-04-30",
+            "buy_prem": 0.21,
+            "sell_prem": 3.69,
+            "ret_pct": 3.15,
+            "days": 5
+          },
+          {
+            "buy": "2024-05-15",
+            "sell": "2024-05-23",
+            "buy_prem": -0.02,
+            "sell_prem": 3.05,
+            "ret_pct": 3.46,
+            "days": 6
+          },
+          {
+            "buy": "2024-05-24",
+            "sell": "2024-06-20",
+            "buy_prem": 0.43,
+            "sell_prem": 3.72,
+            "ret_pct": 8.34,
+            "days": 18
+          },
+          {
+            "buy": "2024-07-31",
+            "sell": "2024-08-01",
+            "buy_prem": 0.34,
+            "sell_prem": 4.94,
+            "ret_pct": 2.51,
+            "days": 1
+          },
+          {
+            "buy": "2024-08-05",
+            "sell": "2024-09-03",
+            "buy_prem": -1.59,
+            "sell_prem": 3.29,
+            "ret_pct": 11.02,
+            "days": 21
+          },
+          {
+            "buy": "2024-09-04",
+            "sell": "2024-12-18",
+            "buy_prem": -0.72,
+            "sell_prem": 7.18,
+            "ret_pct": 22.38,
+            "days": 68
+          },
+          {
+            "buy": "2025-02-28",
+            "sell": "2025-03-03",
+            "buy_prem": -0.09,
+            "sell_prem": 4.82,
+            "ret_pct": 2.14,
+            "days": 1
+          },
+          {
+            "buy": "2025-03-12",
+            "sell": "2025-03-26",
+            "buy_prem": -0.06,
+            "sell_prem": 3.46,
+            "ret_pct": 4.94,
+            "days": 10
+          },
+          {
+            "buy": "2025-03-31",
+            "sell": "2025-04-03",
+            "buy_prem": 0.2,
+            "sell_prem": 4.8,
+            "ret_pct": 0.07,
+            "days": 3
+          },
+          {
+            "buy": "2025-04-07",
+            "sell": "2025-04-08",
+            "buy_prem": -6.45,
+            "sell_prem": 5.13,
+            "ret_pct": 3.52,
+            "days": 1
+          },
+          {
+            "buy": "2025-04-09",
+            "sell": "2025-04-10",
+            "buy_prem": -8.39,
+            "sell_prem": 5.42,
+            "ret_pct": 9.98,
+            "days": 1
+          },
+          {
+            "buy": "2025-04-24",
+            "sell": "2025-05-06",
+            "buy_prem": -0.16,
+            "sell_prem": 3.71,
+            "ret_pct": 4.77,
+            "days": 5
+          },
+          {
+            "buy": "2025-05-12",
+            "sell": "2025-09-30",
+            "buy_prem": -1.06,
+            "sell_prem": 3.12,
+            "ret_pct": 21.09,
+            "days": 100
+          },
+          {
+            "buy": "2025-10-17",
+            "sell": "2025-10-22",
+            "buy_prem": 0.39,
+            "sell_prem": 5.16,
+            "ret_pct": 5.14,
+            "days": 3
+          },
+          {
+            "buy": "2026-03-04",
+            "sell": "2026-03-06",
+            "buy_prem": 0.47,
+            "sell_prem": 4.55,
+            "ret_pct": 2.22,
+            "days": 2
+          },
+          {
+            "buy": "2026-03-23",
+            "sell": "2026-03-26",
+            "buy_prem": -0.36,
+            "sell_prem": 4.3,
+            "ret_pct": 1.93,
+            "days": 3
+          },
+          {
+            "buy": "2026-03-31",
+            "sell": "2026-04-01",
+            "buy_prem": -0.29,
+            "sell_prem": 3.48,
+            "ret_pct": 4.51,
+            "days": 1
+          }
+        ]
+      },
+      "frontier_by_trade_count": [
+        {
+          "buy_th": 0.0,
+          "sell_th": 17.75,
+          "trades": 1,
+          "win_rate": 100.0,
+          "avg_hold_days": 766.0,
+          "avg_trade_ret": 144.84,
+          "strat_ret": 144.36,
+          "strat_ret_gross": 144.84,
+          "bh_ret": 144.84,
+          "excess": -0.49,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2026-06-17 (持仓中)",
+              "buy_prem": -0.43,
+              "sell_prem": 11.42,
+              "ret_pct": 144.84,
+              "days": 766
+            }
+          ]
+        },
+        {
+          "buy_th": 0.0,
+          "sell_th": 13.5,
+          "trades": 2,
+          "win_rate": 100.0,
+          "avg_hold_days": 341.0,
+          "avg_trade_ret": 80.75,
+          "strat_ret": 204.33,
+          "strat_ret_gross": 205.55,
+          "bh_ret": 144.84,
+          "excess": 59.48,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2025-11-13",
+              "buy_prem": -0.43,
+              "sell_prem": 17.57,
+              "ret_pct": 126.73,
+              "days": 624
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-06-17 (持仓中)",
+              "buy_prem": -0.36,
+              "sell_prem": 11.42,
+              "ret_pct": 34.77,
+              "days": 58
+            }
+          ]
+        },
+        {
+          "buy_th": 0.0,
+          "sell_th": 9.25,
+          "trades": 3,
+          "win_rate": 100.0,
+          "avg_hold_days": 206.3,
+          "avg_trade_ret": 54.12,
+          "strat_ret": 252.06,
+          "strat_ret_gross": 254.18,
+          "bh_ret": 144.84,
+          "excess": 107.22,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-12-25",
+              "buy_prem": -0.43,
+              "sell_prem": 9.29,
+              "ret_pct": 87.39,
+              "days": 411
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-10-29",
+              "buy_prem": -0.09,
+              "sell_prem": 10.21,
+              "ret_pct": 36.19,
+              "days": 162
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-06-01",
+              "buy_prem": -0.36,
+              "sell_prem": 11.27,
+              "ret_pct": 38.79,
+              "days": 46
+            }
+          ]
+        },
+        {
+          "buy_th": 4.75,
+          "sell_th": 9.25,
+          "trades": 4,
+          "win_rate": 100.0,
+          "avg_hold_days": 173.2,
+          "avg_trade_ret": 36.32,
+          "strat_ret": 213.1,
+          "strat_ret_gross": 215.61,
+          "bh_ret": 144.84,
+          "excess": 68.25,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-12-25",
+              "buy_prem": -0.43,
+              "sell_prem": 9.29,
+              "ret_pct": 87.39,
+              "days": 411
+            },
+            {
+              "buy": "2025-01-15",
+              "sell": "2025-10-29",
+              "buy_prem": 4.13,
+              "sell_prem": 10.21,
+              "ret_pct": 28.05,
+              "days": 188
+            },
+            {
+              "buy": "2026-01-12",
+              "sell": "2026-06-01",
+              "buy_prem": 4.19,
+              "sell_prem": 11.27,
+              "ret_pct": 22.34,
+              "days": 90
+            },
+            {
+              "buy": "2026-06-11",
+              "sell": "2026-06-17",
+              "buy_prem": 4.75,
+              "sell_prem": 11.42,
+              "ret_pct": 7.52,
+              "days": 4
+            }
+          ]
+        },
+        {
+          "buy_th": 0.0,
+          "sell_th": 5.0,
+          "trades": 5,
+          "win_rate": 100.0,
+          "avg_hold_days": 115.4,
+          "avg_trade_ret": 30.27,
+          "strat_ret": 248.19,
+          "strat_ret_gross": 251.69,
+          "bh_ret": 144.84,
+          "excess": 103.35,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-07-11",
+              "buy_prem": -0.43,
+              "sell_prem": 5.23,
+              "ret_pct": 66.67,
+              "days": 299
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-10-10",
+              "buy_prem": -0.09,
+              "sell_prem": 5.91,
+              "ret_pct": 21.58,
+              "days": 149
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-27",
+              "buy_prem": -0.36,
+              "sell_prem": 5.74,
+              "ret_pct": 1.32,
+              "days": 4
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-05-25",
+              "buy_prem": -0.29,
+              "sell_prem": 7.2,
+              "ret_pct": 31.25,
+              "days": 35
+            }
+          ]
+        },
+        {
+          "buy_th": 0.0,
+          "sell_th": 4.5,
+          "trades": 6,
+          "win_rate": 100.0,
+          "avg_hold_days": 91.5,
+          "avg_trade_ret": 24.26,
+          "strat_ret": 232.41,
+          "strat_ret_gross": 236.43,
+          "bh_ret": 144.84,
+          "excess": 87.57,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-07-11",
+              "buy_prem": -0.43,
+              "sell_prem": 5.23,
+              "ret_pct": 66.67,
+              "days": 299
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-10-10",
+              "buy_prem": -0.06,
+              "sell_prem": 5.91,
+              "ret_pct": 29.41,
+              "days": 141
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-27",
+              "buy_prem": -0.36,
+              "sell_prem": 5.74,
+              "ret_pct": 1.32,
+              "days": 4
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-21",
+              "buy_prem": -0.29,
+              "sell_prem": 4.76,
+              "ret_pct": 15.49,
+              "days": 14
+            }
+          ]
+        },
+        {
+          "buy_th": 7.5,
+          "sell_th": 10.0,
+          "trades": 7,
+          "win_rate": 100.0,
+          "avg_hold_days": 103.3,
+          "avg_trade_ret": 20.61,
+          "strat_ret": 216.43,
+          "strat_ret_gross": 220.89,
+          "bh_ret": 144.84,
+          "excess": 71.58,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-12-31",
+              "buy_prem": -0.43,
+              "sell_prem": 10.19,
+              "ret_pct": 82.08,
+              "days": 415
+            },
+            {
+              "buy": "2025-01-03",
+              "sell": "2025-01-07",
+              "buy_prem": 7.37,
+              "sell_prem": 10.6,
+              "ret_pct": 2.05,
+              "days": 2
+            },
+            {
+              "buy": "2025-01-13",
+              "sell": "2025-10-29",
+              "buy_prem": 5.87,
+              "sell_prem": 10.21,
+              "ret_pct": 28.94,
+              "days": 190
+            },
+            {
+              "buy": "2025-11-05",
+              "sell": "2025-11-06",
+              "buy_prem": 7.15,
+              "sell_prem": 12.1,
+              "ret_pct": 2.73,
+              "days": 1
+            },
+            {
+              "buy": "2025-11-24",
+              "sell": "2025-12-04",
+              "buy_prem": 7.28,
+              "sell_prem": 11.47,
+              "ret_pct": 6.92,
+              "days": 8
+            },
+            {
+              "buy": "2025-12-29",
+              "sell": "2026-06-01",
+              "buy_prem": 7.39,
+              "sell_prem": 11.27,
+              "ret_pct": 19.78,
+              "days": 98
+            },
+            {
+              "buy": "2026-06-04",
+              "sell": "2026-06-17",
+              "buy_prem": 5.85,
+              "sell_prem": 11.42,
+              "ret_pct": 1.79,
+              "days": 9
+            }
+          ]
+        },
+        {
+          "buy_th": 5.0,
+          "sell_th": 6.75,
+          "trades": 8,
+          "win_rate": 100.0,
+          "avg_hold_days": 85.5,
+          "avg_trade_ret": 17.62,
+          "strat_ret": 214.84,
+          "strat_ret_gross": 219.92,
+          "bh_ret": 144.84,
+          "excess": 69.99,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-12-18",
+              "buy_prem": -0.43,
+              "sell_prem": 7.18,
+              "ret_pct": 78.98,
+              "days": 406
+            },
+            {
+              "buy": "2024-12-19",
+              "sell": "2024-12-25",
+              "buy_prem": 4.31,
+              "sell_prem": 9.29,
+              "ret_pct": 7.77,
+              "days": 4
+            },
+            {
+              "buy": "2025-01-15",
+              "sell": "2025-01-16",
+              "buy_prem": 4.13,
+              "sell_prem": 7.74,
+              "ret_pct": 2.41,
+              "days": 1
+            },
+            {
+              "buy": "2025-01-23",
+              "sell": "2025-10-28",
+              "buy_prem": 4.25,
+              "sell_prem": 9.07,
+              "ret_pct": 22.69,
+              "days": 181
+            },
+            {
+              "buy": "2026-01-12",
+              "sell": "2026-05-25",
+              "buy_prem": 4.19,
+              "sell_prem": 7.2,
+              "ret_pct": 14.42,
+              "days": 85
+            },
+            {
+              "buy": "2026-05-26",
+              "sell": "2026-05-29",
+              "buy_prem": 4.73,
+              "sell_prem": 7.46,
+              "ret_pct": 4.04,
+              "days": 3
+            },
+            {
+              "buy": "2026-06-08",
+              "sell": "2026-06-09",
+              "buy_prem": 4.9,
+              "sell_prem": 8.53,
+              "ret_pct": 3.25,
+              "days": 1
+            },
+            {
+              "buy": "2026-06-11",
+              "sell": "2026-06-16",
+              "buy_prem": 4.75,
+              "sell_prem": 9.01,
+              "ret_pct": 7.38,
+              "days": 3
+            }
+          ]
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 4.5,
+          "trades": 9,
+          "win_rate": 100.0,
+          "avg_hold_days": 61.7,
+          "avg_trade_ret": 17.27,
+          "strat_ret": 264.01,
+          "strat_ret_gross": 270.63,
+          "bh_ret": 144.84,
+          "excess": 119.17,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-07-11",
+              "buy_prem": -0.43,
+              "sell_prem": 5.23,
+              "ret_pct": 66.67,
+              "days": 299
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-10-10",
+              "buy_prem": -0.06,
+              "sell_prem": 5.91,
+              "ret_pct": 29.41,
+              "days": 141
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-27",
+              "buy_prem": -0.36,
+              "sell_prem": 5.74,
+              "ret_pct": 1.32,
+              "days": 4
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-21",
+              "buy_prem": -0.29,
+              "sell_prem": 4.76,
+              "ret_pct": 15.49,
+              "days": 14
+            }
+          ]
+        },
+        {
+          "buy_th": 0.0,
+          "sell_th": 3.75,
+          "trades": 10,
+          "win_rate": 100.0,
+          "avg_hold_days": 50.3,
+          "avg_trade_ret": 14.99,
+          "strat_ret": 268.49,
+          "strat_ret_gross": 275.94,
+          "bh_ret": 144.84,
+          "excess": 123.64,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-07-11",
+              "buy_prem": -0.02,
+              "sell_prem": 5.23,
+              "ret_pct": 15.15,
+              "days": 40
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ]
+        },
+        {
+          "buy_th": 0.25,
+          "sell_th": 3.75,
+          "trades": 11,
+          "win_rate": 100.0,
+          "avg_hold_days": 47.2,
+          "avg_trade_ret": 14.26,
+          "strat_ret": 289.83,
+          "strat_ret_gross": 298.51,
+          "bh_ret": 144.84,
+          "excess": 144.99,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ]
+        },
+        {
+          "buy_th": 2.25,
+          "sell_th": 4.5,
+          "trades": 12,
+          "win_rate": 100.0,
+          "avg_hold_days": 50.7,
+          "avg_trade_ret": 10.99,
+          "strat_ret": 201.9,
+          "strat_ret_gross": 209.24,
+          "bh_ret": 144.84,
+          "excess": 57.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-07-11",
+              "buy_prem": -0.43,
+              "sell_prem": 5.23,
+              "ret_pct": 66.67,
+              "days": 299
+            },
+            {
+              "buy": "2024-07-12",
+              "sell": "2024-07-17",
+              "buy_prem": 1.29,
+              "sell_prem": 4.64,
+              "ret_pct": 0.75,
+              "days": 3
+            },
+            {
+              "buy": "2024-07-22",
+              "sell": "2024-12-18",
+              "buy_prem": 0.93,
+              "sell_prem": 7.18,
+              "ret_pct": 14.4,
+              "days": 100
+            },
+            {
+              "buy": "2024-12-20",
+              "sell": "2024-12-23",
+              "buy_prem": 2.21,
+              "sell_prem": 5.91,
+              "ret_pct": 4.43,
+              "days": 1
+            },
+            {
+              "buy": "2025-02-13",
+              "sell": "2025-10-10",
+              "buy_prem": 1.19,
+              "sell_prem": 5.91,
+              "ret_pct": 13.79,
+              "days": 160
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-02-02",
+              "sell": "2026-02-04",
+              "buy_prem": 0.77,
+              "sell_prem": 5.42,
+              "ret_pct": 1.47,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-02",
+              "sell": "2026-03-06",
+              "buy_prem": 2.14,
+              "sell_prem": 4.55,
+              "ret_pct": 0.31,
+              "days": 4
+            },
+            {
+              "buy": "2026-03-09",
+              "sell": "2026-03-18",
+              "buy_prem": 0.87,
+              "sell_prem": 4.87,
+              "ret_pct": 1.53,
+              "days": 7
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-27",
+              "buy_prem": -0.36,
+              "sell_prem": 5.74,
+              "ret_pct": 1.32,
+              "days": 4
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-21",
+              "buy_prem": -0.29,
+              "sell_prem": 4.76,
+              "ret_pct": 15.49,
+              "days": 14
+            },
+            {
+              "buy": "2026-05-08",
+              "sell": "2026-05-25",
+              "buy_prem": 1.93,
+              "sell_prem": 7.2,
+              "ret_pct": 6.56,
+              "days": 11
+            }
+          ]
+        },
+        {
+          "buy_th": 0.0,
+          "sell_th": 3.25,
+          "trades": 13,
+          "win_rate": 100.0,
+          "avg_hold_days": 36.2,
+          "avg_trade_ret": 10.82,
+          "strat_ret": 258.17,
+          "strat_ret_gross": 267.6,
+          "bh_ret": 144.84,
+          "excess": 113.32,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-10-25",
+              "buy_prem": -0.43,
+              "sell_prem": 3.26,
+              "ret_pct": 16.92,
+              "days": 126
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-06-20",
+              "buy_prem": -0.02,
+              "sell_prem": 3.72,
+              "ret_pct": 10.44,
+              "days": 25
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-10-09",
+              "buy_prem": -1.06,
+              "sell_prem": 4.06,
+              "ret_pct": 22.01,
+              "days": 101
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ]
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.75,
+          "trades": 14,
+          "win_rate": 100.0,
+          "avg_hold_days": 37.5,
+          "avg_trade_ret": 11.91,
+          "strat_ret": 326.89,
+          "strat_ret_gross": 339.02,
+          "bh_ret": 144.84,
+          "excess": 182.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ]
+        },
+        {
+          "buy_th": 0.25,
+          "sell_th": 3.25,
+          "trades": 15,
+          "win_rate": 100.0,
+          "avg_hold_days": 31.9,
+          "avg_trade_ret": 9.59,
+          "strat_ret": 268.22,
+          "strat_ret_gross": 279.44,
+          "bh_ret": 144.84,
+          "excess": 123.37,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-10-25",
+              "buy_prem": -0.43,
+              "sell_prem": 3.26,
+              "ret_pct": 16.92,
+              "days": 126
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-06-20",
+              "buy_prem": -0.02,
+              "sell_prem": 3.72,
+              "ret_pct": 10.44,
+              "days": 25
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-10-09",
+              "buy_prem": -1.06,
+              "sell_prem": 4.06,
+              "ret_pct": 22.01,
+              "days": 101
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ]
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.5,
+          "trades": 16,
+          "win_rate": 100.0,
+          "avg_hold_days": 31.1,
+          "avg_trade_ret": 9.59,
+          "strat_ret": 285.42,
+          "strat_ret_gross": 297.96,
+          "bh_ret": 144.84,
+          "excess": 140.57,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-06-20",
+              "buy_prem": -0.02,
+              "sell_prem": 3.72,
+              "ret_pct": 10.44,
+              "days": 25
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-10-09",
+              "buy_prem": -1.06,
+              "sell_prem": 4.06,
+              "ret_pct": 22.01,
+              "days": 101
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ]
+        },
+        {
+          "buy_th": 0.25,
+          "sell_th": 3.0,
+          "trades": 17,
+          "win_rate": 100.0,
+          "avg_hold_days": 27.5,
+          "avg_trade_ret": 8.72,
+          "strat_ret": 281.9,
+          "strat_ret_gross": 295.12,
+          "bh_ret": 144.84,
+          "excess": 137.06,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-08-24",
+              "buy_prem": -0.43,
+              "sell_prem": 3.2,
+              "ret_pct": 21.42,
+              "days": 88
+            },
+            {
+              "buy": "2023-08-25",
+              "sell": "2023-10-25",
+              "buy_prem": -1.18,
+              "sell_prem": 3.26,
+              "ret_pct": 0.09,
+              "days": 37
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-05-23",
+              "buy_prem": -0.02,
+              "sell_prem": 3.05,
+              "ret_pct": 3.46,
+              "days": 6
+            },
+            {
+              "buy": "2024-06-05",
+              "sell": "2024-06-20",
+              "buy_prem": 0.03,
+              "sell_prem": 3.72,
+              "ret_pct": 7.76,
+              "days": 10
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-09-30",
+              "buy_prem": -1.06,
+              "sell_prem": 3.12,
+              "ret_pct": 21.09,
+              "days": 100
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ]
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.25,
+          "trades": 18,
+          "win_rate": 100.0,
+          "avg_hold_days": 26.9,
+          "avg_trade_ret": 8.54,
+          "strat_ret": 303.22,
+          "strat_ret_gross": 318.01,
+          "bh_ret": 144.84,
+          "excess": 158.37,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-10-25",
+              "buy_prem": -0.43,
+              "sell_prem": 3.26,
+              "ret_pct": 16.92,
+              "days": 126
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-06-20",
+              "buy_prem": -0.02,
+              "sell_prem": 3.72,
+              "ret_pct": 10.44,
+              "days": 25
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-10-09",
+              "buy_prem": -1.06,
+              "sell_prem": 4.06,
+              "ret_pct": 22.01,
+              "days": 101
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ]
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.0,
+          "trades": 20,
+          "win_rate": 100.0,
+          "avg_hold_days": 24.1,
+          "avg_trade_ret": 7.94,
+          "strat_ret": 320.48,
+          "strat_ret_gross": 337.65,
+          "bh_ret": 144.84,
+          "excess": 175.63,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-08-24",
+              "buy_prem": -0.43,
+              "sell_prem": 3.2,
+              "ret_pct": 21.42,
+              "days": 88
+            },
+            {
+              "buy": "2023-08-25",
+              "sell": "2023-10-25",
+              "buy_prem": -1.18,
+              "sell_prem": 3.26,
+              "ret_pct": 0.09,
+              "days": 37
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-05-23",
+              "buy_prem": -0.02,
+              "sell_prem": 3.05,
+              "ret_pct": 3.46,
+              "days": 6
+            },
+            {
+              "buy": "2024-05-24",
+              "sell": "2024-06-20",
+              "buy_prem": 0.43,
+              "sell_prem": 3.72,
+              "ret_pct": 8.34,
+              "days": 18
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-09-30",
+              "buy_prem": -1.06,
+              "sell_prem": 3.12,
+              "ret_pct": 21.09,
+              "days": 100
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ]
+        }
+      ]
+    },
+    "trade_frequency_recent_3y": {
+      "hold_return_pct": 144.84,
+      "max_return_strategy": {
+        "buy_th": 0.5,
+        "sell_th": 3.75,
+        "trades": 14,
+        "win_rate": 100.0,
+        "avg_hold_days": 37.5,
+        "avg_trade_ret": 11.91,
+        "strat_ret": 326.89,
+        "strat_ret_gross": 339.02,
+        "bh_ret": 144.84,
+        "excess": 182.05,
+        "trade_details": [
+          {
+            "buy": "2023-04-17",
+            "sell": "2024-04-15",
+            "buy_prem": -0.43,
+            "sell_prem": 4.34,
+            "ret_pct": 43.64,
+            "days": 240
+          },
+          {
+            "buy": "2024-04-23",
+            "sell": "2024-07-11",
+            "buy_prem": 0.21,
+            "sell_prem": 5.23,
+            "ret_pct": 21.98,
+            "days": 53
+          },
+          {
+            "buy": "2024-07-31",
+            "sell": "2024-08-01",
+            "buy_prem": 0.34,
+            "sell_prem": 4.94,
+            "ret_pct": 2.51,
+            "days": 1
+          },
+          {
+            "buy": "2024-08-05",
+            "sell": "2024-12-18",
+            "buy_prem": -1.59,
+            "sell_prem": 7.18,
+            "ret_pct": 30.51,
+            "days": 90
+          },
+          {
+            "buy": "2025-02-28",
+            "sell": "2025-03-03",
+            "buy_prem": -0.09,
+            "sell_prem": 4.82,
+            "ret_pct": 2.14,
+            "days": 1
+          },
+          {
+            "buy": "2025-03-12",
+            "sell": "2025-03-28",
+            "buy_prem": -0.06,
+            "sell_prem": 4.32,
+            "ret_pct": 2.54,
+            "days": 12
+          },
+          {
+            "buy": "2025-03-31",
+            "sell": "2025-04-03",
+            "buy_prem": 0.2,
+            "sell_prem": 4.8,
+            "ret_pct": 0.07,
+            "days": 3
+          },
+          {
+            "buy": "2025-04-07",
+            "sell": "2025-04-08",
+            "buy_prem": -6.45,
+            "sell_prem": 5.13,
+            "ret_pct": 3.52,
+            "days": 1
+          },
+          {
+            "buy": "2025-04-09",
+            "sell": "2025-04-10",
+            "buy_prem": -8.39,
+            "sell_prem": 5.42,
+            "ret_pct": 9.98,
+            "days": 1
+          },
+          {
+            "buy": "2025-04-24",
+            "sell": "2025-10-09",
+            "buy_prem": -0.16,
+            "sell_prem": 4.06,
+            "ret_pct": 31.7,
+            "days": 110
+          },
+          {
+            "buy": "2025-10-17",
+            "sell": "2025-10-22",
+            "buy_prem": 0.39,
+            "sell_prem": 5.16,
+            "ret_pct": 5.14,
+            "days": 3
+          },
+          {
+            "buy": "2026-03-04",
+            "sell": "2026-03-06",
+            "buy_prem": 0.47,
+            "sell_prem": 4.55,
+            "ret_pct": 2.22,
+            "days": 2
+          },
+          {
+            "buy": "2026-03-23",
+            "sell": "2026-03-26",
+            "buy_prem": -0.36,
+            "sell_prem": 4.3,
+            "ret_pct": 1.93,
+            "days": 3
+          },
+          {
+            "buy": "2026-03-31",
+            "sell": "2026-04-08",
+            "buy_prem": -0.29,
+            "sell_prem": 4.49,
+            "ret_pct": 8.8,
+            "days": 5
+          }
+        ]
+      },
+      "best_with_min_trades": [
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.75,
+          "trades": 14,
+          "win_rate": 100.0,
+          "avg_hold_days": 37.5,
+          "avg_trade_ret": 11.91,
+          "strat_ret": 326.89,
+          "strat_ret_gross": 339.02,
+          "bh_ret": 144.84,
+          "excess": 182.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ],
+          "min_trades_req": 3
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.75,
+          "trades": 14,
+          "win_rate": 100.0,
+          "avg_hold_days": 37.5,
+          "avg_trade_ret": 11.91,
+          "strat_ret": 326.89,
+          "strat_ret_gross": 339.02,
+          "bh_ret": 144.84,
+          "excess": 182.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ],
+          "min_trades_req": 5
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.75,
+          "trades": 14,
+          "win_rate": 100.0,
+          "avg_hold_days": 37.5,
+          "avg_trade_ret": 11.91,
+          "strat_ret": 326.89,
+          "strat_ret_gross": 339.02,
+          "bh_ret": 144.84,
+          "excess": 182.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ],
+          "min_trades_req": 8
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.75,
+          "trades": 14,
+          "win_rate": 100.0,
+          "avg_hold_days": 37.5,
+          "avg_trade_ret": 11.91,
+          "strat_ret": 326.89,
+          "strat_ret_gross": 339.02,
+          "bh_ret": 144.84,
+          "excess": 182.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ],
+          "min_trades_req": 10
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.75,
+          "trades": 14,
+          "win_rate": 100.0,
+          "avg_hold_days": 37.5,
+          "avg_trade_ret": 11.91,
+          "strat_ret": 326.89,
+          "strat_ret_gross": 339.02,
+          "bh_ret": 144.84,
+          "excess": 182.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ],
+          "min_trades_req": 12
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.0,
+          "trades": 20,
+          "win_rate": 100.0,
+          "avg_hold_days": 24.1,
+          "avg_trade_ret": 7.94,
+          "strat_ret": 320.48,
+          "strat_ret_gross": 337.65,
+          "bh_ret": 144.84,
+          "excess": 175.63,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-08-24",
+              "buy_prem": -0.43,
+              "sell_prem": 3.2,
+              "ret_pct": 21.42,
+              "days": 88
+            },
+            {
+              "buy": "2023-08-25",
+              "sell": "2023-10-25",
+              "buy_prem": -1.18,
+              "sell_prem": 3.26,
+              "ret_pct": 0.09,
+              "days": 37
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-05-23",
+              "buy_prem": -0.02,
+              "sell_prem": 3.05,
+              "ret_pct": 3.46,
+              "days": 6
+            },
+            {
+              "buy": "2024-05-24",
+              "sell": "2024-06-20",
+              "buy_prem": 0.43,
+              "sell_prem": 3.72,
+              "ret_pct": 8.34,
+              "days": 18
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-09-30",
+              "buy_prem": -1.06,
+              "sell_prem": 3.12,
+              "ret_pct": 21.09,
+              "days": 100
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ],
+          "min_trades_req": 15
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.0,
+          "trades": 20,
+          "win_rate": 100.0,
+          "avg_hold_days": 24.1,
+          "avg_trade_ret": 7.94,
+          "strat_ret": 320.48,
+          "strat_ret_gross": 337.65,
+          "bh_ret": 144.84,
+          "excess": 175.63,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-08-24",
+              "buy_prem": -0.43,
+              "sell_prem": 3.2,
+              "ret_pct": 21.42,
+              "days": 88
+            },
+            {
+              "buy": "2023-08-25",
+              "sell": "2023-10-25",
+              "buy_prem": -1.18,
+              "sell_prem": 3.26,
+              "ret_pct": 0.09,
+              "days": 37
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-05-23",
+              "buy_prem": -0.02,
+              "sell_prem": 3.05,
+              "ret_pct": 3.46,
+              "days": 6
+            },
+            {
+              "buy": "2024-05-24",
+              "sell": "2024-06-20",
+              "buy_prem": 0.43,
+              "sell_prem": 3.72,
+              "ret_pct": 8.34,
+              "days": 18
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-09-30",
+              "buy_prem": -1.06,
+              "sell_prem": 3.12,
+              "ret_pct": 21.09,
+              "days": 100
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ],
+          "min_trades_req": 20
+        }
+      ],
+      "most_trades_near_90pct_max": {
+        "buy_th": 0.5,
+        "sell_th": 3.0,
+        "trades": 20,
+        "win_rate": 100.0,
+        "avg_hold_days": 24.1,
+        "avg_trade_ret": 7.94,
+        "strat_ret": 320.48,
+        "strat_ret_gross": 337.65,
+        "bh_ret": 144.84,
+        "excess": 175.63,
+        "trade_details": [
+          {
+            "buy": "2023-04-17",
+            "sell": "2023-08-24",
+            "buy_prem": -0.43,
+            "sell_prem": 3.2,
+            "ret_pct": 21.42,
+            "days": 88
+          },
+          {
+            "buy": "2023-08-25",
+            "sell": "2023-10-25",
+            "buy_prem": -1.18,
+            "sell_prem": 3.26,
+            "ret_pct": 0.09,
+            "days": 37
+          },
+          {
+            "buy": "2023-11-01",
+            "sell": "2024-04-12",
+            "buy_prem": -0.12,
+            "sell_prem": 3.49,
+            "ret_pct": 26.09,
+            "days": 108
+          },
+          {
+            "buy": "2024-04-23",
+            "sell": "2024-04-30",
+            "buy_prem": 0.21,
+            "sell_prem": 3.69,
+            "ret_pct": 3.15,
+            "days": 5
+          },
+          {
+            "buy": "2024-05-15",
+            "sell": "2024-05-23",
+            "buy_prem": -0.02,
+            "sell_prem": 3.05,
+            "ret_pct": 3.46,
+            "days": 6
+          },
+          {
+            "buy": "2024-05-24",
+            "sell": "2024-06-20",
+            "buy_prem": 0.43,
+            "sell_prem": 3.72,
+            "ret_pct": 8.34,
+            "days": 18
+          },
+          {
+            "buy": "2024-07-31",
+            "sell": "2024-08-01",
+            "buy_prem": 0.34,
+            "sell_prem": 4.94,
+            "ret_pct": 2.51,
+            "days": 1
+          },
+          {
+            "buy": "2024-08-05",
+            "sell": "2024-09-03",
+            "buy_prem": -1.59,
+            "sell_prem": 3.29,
+            "ret_pct": 11.02,
+            "days": 21
+          },
+          {
+            "buy": "2024-09-04",
+            "sell": "2024-12-18",
+            "buy_prem": -0.72,
+            "sell_prem": 7.18,
+            "ret_pct": 22.38,
+            "days": 68
+          },
+          {
+            "buy": "2025-02-28",
+            "sell": "2025-03-03",
+            "buy_prem": -0.09,
+            "sell_prem": 4.82,
+            "ret_pct": 2.14,
+            "days": 1
+          },
+          {
+            "buy": "2025-03-12",
+            "sell": "2025-03-26",
+            "buy_prem": -0.06,
+            "sell_prem": 3.46,
+            "ret_pct": 4.94,
+            "days": 10
+          },
+          {
+            "buy": "2025-03-31",
+            "sell": "2025-04-03",
+            "buy_prem": 0.2,
+            "sell_prem": 4.8,
+            "ret_pct": 0.07,
+            "days": 3
+          },
+          {
+            "buy": "2025-04-07",
+            "sell": "2025-04-08",
+            "buy_prem": -6.45,
+            "sell_prem": 5.13,
+            "ret_pct": 3.52,
+            "days": 1
+          },
+          {
+            "buy": "2025-04-09",
+            "sell": "2025-04-10",
+            "buy_prem": -8.39,
+            "sell_prem": 5.42,
+            "ret_pct": 9.98,
+            "days": 1
+          },
+          {
+            "buy": "2025-04-24",
+            "sell": "2025-05-06",
+            "buy_prem": -0.16,
+            "sell_prem": 3.71,
+            "ret_pct": 4.77,
+            "days": 5
+          },
+          {
+            "buy": "2025-05-12",
+            "sell": "2025-09-30",
+            "buy_prem": -1.06,
+            "sell_prem": 3.12,
+            "ret_pct": 21.09,
+            "days": 100
+          },
+          {
+            "buy": "2025-10-17",
+            "sell": "2025-10-22",
+            "buy_prem": 0.39,
+            "sell_prem": 5.16,
+            "ret_pct": 5.14,
+            "days": 3
+          },
+          {
+            "buy": "2026-03-04",
+            "sell": "2026-03-06",
+            "buy_prem": 0.47,
+            "sell_prem": 4.55,
+            "ret_pct": 2.22,
+            "days": 2
+          },
+          {
+            "buy": "2026-03-23",
+            "sell": "2026-03-26",
+            "buy_prem": -0.36,
+            "sell_prem": 4.3,
+            "ret_pct": 1.93,
+            "days": 3
+          },
+          {
+            "buy": "2026-03-31",
+            "sell": "2026-04-01",
+            "buy_prem": -0.29,
+            "sell_prem": 3.48,
+            "ret_pct": 4.51,
+            "days": 1
+          }
+        ]
+      },
+      "frontier_by_trade_count": [
+        {
+          "buy_th": 0.0,
+          "sell_th": 17.75,
+          "trades": 1,
+          "win_rate": 100.0,
+          "avg_hold_days": 766.0,
+          "avg_trade_ret": 144.84,
+          "strat_ret": 144.36,
+          "strat_ret_gross": 144.84,
+          "bh_ret": 144.84,
+          "excess": -0.49,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2026-06-17 (持仓中)",
+              "buy_prem": -0.43,
+              "sell_prem": 11.42,
+              "ret_pct": 144.84,
+              "days": 766
+            }
+          ]
+        },
+        {
+          "buy_th": 0.0,
+          "sell_th": 13.5,
+          "trades": 2,
+          "win_rate": 100.0,
+          "avg_hold_days": 341.0,
+          "avg_trade_ret": 80.75,
+          "strat_ret": 204.33,
+          "strat_ret_gross": 205.55,
+          "bh_ret": 144.84,
+          "excess": 59.48,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2025-11-13",
+              "buy_prem": -0.43,
+              "sell_prem": 17.57,
+              "ret_pct": 126.73,
+              "days": 624
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-06-17 (持仓中)",
+              "buy_prem": -0.36,
+              "sell_prem": 11.42,
+              "ret_pct": 34.77,
+              "days": 58
+            }
+          ]
+        },
+        {
+          "buy_th": 0.0,
+          "sell_th": 9.25,
+          "trades": 3,
+          "win_rate": 100.0,
+          "avg_hold_days": 206.3,
+          "avg_trade_ret": 54.12,
+          "strat_ret": 252.06,
+          "strat_ret_gross": 254.18,
+          "bh_ret": 144.84,
+          "excess": 107.22,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-12-25",
+              "buy_prem": -0.43,
+              "sell_prem": 9.29,
+              "ret_pct": 87.39,
+              "days": 411
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-10-29",
+              "buy_prem": -0.09,
+              "sell_prem": 10.21,
+              "ret_pct": 36.19,
+              "days": 162
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-06-01",
+              "buy_prem": -0.36,
+              "sell_prem": 11.27,
+              "ret_pct": 38.79,
+              "days": 46
+            }
+          ]
+        },
+        {
+          "buy_th": 4.75,
+          "sell_th": 9.25,
+          "trades": 4,
+          "win_rate": 100.0,
+          "avg_hold_days": 173.2,
+          "avg_trade_ret": 36.32,
+          "strat_ret": 213.1,
+          "strat_ret_gross": 215.61,
+          "bh_ret": 144.84,
+          "excess": 68.25,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-12-25",
+              "buy_prem": -0.43,
+              "sell_prem": 9.29,
+              "ret_pct": 87.39,
+              "days": 411
+            },
+            {
+              "buy": "2025-01-15",
+              "sell": "2025-10-29",
+              "buy_prem": 4.13,
+              "sell_prem": 10.21,
+              "ret_pct": 28.05,
+              "days": 188
+            },
+            {
+              "buy": "2026-01-12",
+              "sell": "2026-06-01",
+              "buy_prem": 4.19,
+              "sell_prem": 11.27,
+              "ret_pct": 22.34,
+              "days": 90
+            },
+            {
+              "buy": "2026-06-11",
+              "sell": "2026-06-17",
+              "buy_prem": 4.75,
+              "sell_prem": 11.42,
+              "ret_pct": 7.52,
+              "days": 4
+            }
+          ]
+        },
+        {
+          "buy_th": 0.0,
+          "sell_th": 5.0,
+          "trades": 5,
+          "win_rate": 100.0,
+          "avg_hold_days": 115.4,
+          "avg_trade_ret": 30.27,
+          "strat_ret": 248.19,
+          "strat_ret_gross": 251.69,
+          "bh_ret": 144.84,
+          "excess": 103.35,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-07-11",
+              "buy_prem": -0.43,
+              "sell_prem": 5.23,
+              "ret_pct": 66.67,
+              "days": 299
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-10-10",
+              "buy_prem": -0.09,
+              "sell_prem": 5.91,
+              "ret_pct": 21.58,
+              "days": 149
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-27",
+              "buy_prem": -0.36,
+              "sell_prem": 5.74,
+              "ret_pct": 1.32,
+              "days": 4
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-05-25",
+              "buy_prem": -0.29,
+              "sell_prem": 7.2,
+              "ret_pct": 31.25,
+              "days": 35
+            }
+          ]
+        },
+        {
+          "buy_th": 0.0,
+          "sell_th": 4.5,
+          "trades": 6,
+          "win_rate": 100.0,
+          "avg_hold_days": 91.5,
+          "avg_trade_ret": 24.26,
+          "strat_ret": 232.41,
+          "strat_ret_gross": 236.43,
+          "bh_ret": 144.84,
+          "excess": 87.57,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-07-11",
+              "buy_prem": -0.43,
+              "sell_prem": 5.23,
+              "ret_pct": 66.67,
+              "days": 299
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-10-10",
+              "buy_prem": -0.06,
+              "sell_prem": 5.91,
+              "ret_pct": 29.41,
+              "days": 141
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-27",
+              "buy_prem": -0.36,
+              "sell_prem": 5.74,
+              "ret_pct": 1.32,
+              "days": 4
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-21",
+              "buy_prem": -0.29,
+              "sell_prem": 4.76,
+              "ret_pct": 15.49,
+              "days": 14
+            }
+          ]
+        },
+        {
+          "buy_th": 7.5,
+          "sell_th": 10.0,
+          "trades": 7,
+          "win_rate": 100.0,
+          "avg_hold_days": 103.3,
+          "avg_trade_ret": 20.61,
+          "strat_ret": 216.43,
+          "strat_ret_gross": 220.89,
+          "bh_ret": 144.84,
+          "excess": 71.58,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-12-31",
+              "buy_prem": -0.43,
+              "sell_prem": 10.19,
+              "ret_pct": 82.08,
+              "days": 415
+            },
+            {
+              "buy": "2025-01-03",
+              "sell": "2025-01-07",
+              "buy_prem": 7.37,
+              "sell_prem": 10.6,
+              "ret_pct": 2.05,
+              "days": 2
+            },
+            {
+              "buy": "2025-01-13",
+              "sell": "2025-10-29",
+              "buy_prem": 5.87,
+              "sell_prem": 10.21,
+              "ret_pct": 28.94,
+              "days": 190
+            },
+            {
+              "buy": "2025-11-05",
+              "sell": "2025-11-06",
+              "buy_prem": 7.15,
+              "sell_prem": 12.1,
+              "ret_pct": 2.73,
+              "days": 1
+            },
+            {
+              "buy": "2025-11-24",
+              "sell": "2025-12-04",
+              "buy_prem": 7.28,
+              "sell_prem": 11.47,
+              "ret_pct": 6.92,
+              "days": 8
+            },
+            {
+              "buy": "2025-12-29",
+              "sell": "2026-06-01",
+              "buy_prem": 7.39,
+              "sell_prem": 11.27,
+              "ret_pct": 19.78,
+              "days": 98
+            },
+            {
+              "buy": "2026-06-04",
+              "sell": "2026-06-17",
+              "buy_prem": 5.85,
+              "sell_prem": 11.42,
+              "ret_pct": 1.79,
+              "days": 9
+            }
+          ]
+        },
+        {
+          "buy_th": 5.0,
+          "sell_th": 6.75,
+          "trades": 8,
+          "win_rate": 100.0,
+          "avg_hold_days": 85.5,
+          "avg_trade_ret": 17.62,
+          "strat_ret": 214.84,
+          "strat_ret_gross": 219.92,
+          "bh_ret": 144.84,
+          "excess": 69.99,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-12-18",
+              "buy_prem": -0.43,
+              "sell_prem": 7.18,
+              "ret_pct": 78.98,
+              "days": 406
+            },
+            {
+              "buy": "2024-12-19",
+              "sell": "2024-12-25",
+              "buy_prem": 4.31,
+              "sell_prem": 9.29,
+              "ret_pct": 7.77,
+              "days": 4
+            },
+            {
+              "buy": "2025-01-15",
+              "sell": "2025-01-16",
+              "buy_prem": 4.13,
+              "sell_prem": 7.74,
+              "ret_pct": 2.41,
+              "days": 1
+            },
+            {
+              "buy": "2025-01-23",
+              "sell": "2025-10-28",
+              "buy_prem": 4.25,
+              "sell_prem": 9.07,
+              "ret_pct": 22.69,
+              "days": 181
+            },
+            {
+              "buy": "2026-01-12",
+              "sell": "2026-05-25",
+              "buy_prem": 4.19,
+              "sell_prem": 7.2,
+              "ret_pct": 14.42,
+              "days": 85
+            },
+            {
+              "buy": "2026-05-26",
+              "sell": "2026-05-29",
+              "buy_prem": 4.73,
+              "sell_prem": 7.46,
+              "ret_pct": 4.04,
+              "days": 3
+            },
+            {
+              "buy": "2026-06-08",
+              "sell": "2026-06-09",
+              "buy_prem": 4.9,
+              "sell_prem": 8.53,
+              "ret_pct": 3.25,
+              "days": 1
+            },
+            {
+              "buy": "2026-06-11",
+              "sell": "2026-06-16",
+              "buy_prem": 4.75,
+              "sell_prem": 9.01,
+              "ret_pct": 7.38,
+              "days": 3
+            }
+          ]
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 4.5,
+          "trades": 9,
+          "win_rate": 100.0,
+          "avg_hold_days": 61.7,
+          "avg_trade_ret": 17.27,
+          "strat_ret": 264.01,
+          "strat_ret_gross": 270.63,
+          "bh_ret": 144.84,
+          "excess": 119.17,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-07-11",
+              "buy_prem": -0.43,
+              "sell_prem": 5.23,
+              "ret_pct": 66.67,
+              "days": 299
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-10-10",
+              "buy_prem": -0.06,
+              "sell_prem": 5.91,
+              "ret_pct": 29.41,
+              "days": 141
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-27",
+              "buy_prem": -0.36,
+              "sell_prem": 5.74,
+              "ret_pct": 1.32,
+              "days": 4
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-21",
+              "buy_prem": -0.29,
+              "sell_prem": 4.76,
+              "ret_pct": 15.49,
+              "days": 14
+            }
+          ]
+        },
+        {
+          "buy_th": 0.0,
+          "sell_th": 3.75,
+          "trades": 10,
+          "win_rate": 100.0,
+          "avg_hold_days": 50.3,
+          "avg_trade_ret": 14.99,
+          "strat_ret": 268.49,
+          "strat_ret_gross": 275.94,
+          "bh_ret": 144.84,
+          "excess": 123.64,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-07-11",
+              "buy_prem": -0.02,
+              "sell_prem": 5.23,
+              "ret_pct": 15.15,
+              "days": 40
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ]
+        },
+        {
+          "buy_th": 0.25,
+          "sell_th": 3.75,
+          "trades": 11,
+          "win_rate": 100.0,
+          "avg_hold_days": 47.2,
+          "avg_trade_ret": 14.26,
+          "strat_ret": 289.83,
+          "strat_ret_gross": 298.51,
+          "bh_ret": 144.84,
+          "excess": 144.99,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ]
+        },
+        {
+          "buy_th": 2.25,
+          "sell_th": 4.5,
+          "trades": 12,
+          "win_rate": 100.0,
+          "avg_hold_days": 50.7,
+          "avg_trade_ret": 10.99,
+          "strat_ret": 201.9,
+          "strat_ret_gross": 209.24,
+          "bh_ret": 144.84,
+          "excess": 57.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-07-11",
+              "buy_prem": -0.43,
+              "sell_prem": 5.23,
+              "ret_pct": 66.67,
+              "days": 299
+            },
+            {
+              "buy": "2024-07-12",
+              "sell": "2024-07-17",
+              "buy_prem": 1.29,
+              "sell_prem": 4.64,
+              "ret_pct": 0.75,
+              "days": 3
+            },
+            {
+              "buy": "2024-07-22",
+              "sell": "2024-12-18",
+              "buy_prem": 0.93,
+              "sell_prem": 7.18,
+              "ret_pct": 14.4,
+              "days": 100
+            },
+            {
+              "buy": "2024-12-20",
+              "sell": "2024-12-23",
+              "buy_prem": 2.21,
+              "sell_prem": 5.91,
+              "ret_pct": 4.43,
+              "days": 1
+            },
+            {
+              "buy": "2025-02-13",
+              "sell": "2025-10-10",
+              "buy_prem": 1.19,
+              "sell_prem": 5.91,
+              "ret_pct": 13.79,
+              "days": 160
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-02-02",
+              "sell": "2026-02-04",
+              "buy_prem": 0.77,
+              "sell_prem": 5.42,
+              "ret_pct": 1.47,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-02",
+              "sell": "2026-03-06",
+              "buy_prem": 2.14,
+              "sell_prem": 4.55,
+              "ret_pct": 0.31,
+              "days": 4
+            },
+            {
+              "buy": "2026-03-09",
+              "sell": "2026-03-18",
+              "buy_prem": 0.87,
+              "sell_prem": 4.87,
+              "ret_pct": 1.53,
+              "days": 7
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-27",
+              "buy_prem": -0.36,
+              "sell_prem": 5.74,
+              "ret_pct": 1.32,
+              "days": 4
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-21",
+              "buy_prem": -0.29,
+              "sell_prem": 4.76,
+              "ret_pct": 15.49,
+              "days": 14
+            },
+            {
+              "buy": "2026-05-08",
+              "sell": "2026-05-25",
+              "buy_prem": 1.93,
+              "sell_prem": 7.2,
+              "ret_pct": 6.56,
+              "days": 11
+            }
+          ]
+        },
+        {
+          "buy_th": 0.0,
+          "sell_th": 3.25,
+          "trades": 13,
+          "win_rate": 100.0,
+          "avg_hold_days": 36.2,
+          "avg_trade_ret": 10.82,
+          "strat_ret": 258.17,
+          "strat_ret_gross": 267.6,
+          "bh_ret": 144.84,
+          "excess": 113.32,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-10-25",
+              "buy_prem": -0.43,
+              "sell_prem": 3.26,
+              "ret_pct": 16.92,
+              "days": 126
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-06-20",
+              "buy_prem": -0.02,
+              "sell_prem": 3.72,
+              "ret_pct": 10.44,
+              "days": 25
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-10-09",
+              "buy_prem": -1.06,
+              "sell_prem": 4.06,
+              "ret_pct": 22.01,
+              "days": 101
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ]
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.75,
+          "trades": 14,
+          "win_rate": 100.0,
+          "avg_hold_days": 37.5,
+          "avg_trade_ret": 11.91,
+          "strat_ret": 326.89,
+          "strat_ret_gross": 339.02,
+          "bh_ret": 144.84,
+          "excess": 182.05,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-07-11",
+              "buy_prem": 0.21,
+              "sell_prem": 5.23,
+              "ret_pct": 21.98,
+              "days": 53
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-10-09",
+              "buy_prem": -0.16,
+              "sell_prem": 4.06,
+              "ret_pct": 31.7,
+              "days": 110
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ]
+        },
+        {
+          "buy_th": 0.25,
+          "sell_th": 3.25,
+          "trades": 15,
+          "win_rate": 100.0,
+          "avg_hold_days": 31.9,
+          "avg_trade_ret": 9.59,
+          "strat_ret": 268.22,
+          "strat_ret_gross": 279.44,
+          "bh_ret": 144.84,
+          "excess": 123.37,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-10-25",
+              "buy_prem": -0.43,
+              "sell_prem": 3.26,
+              "ret_pct": 16.92,
+              "days": 126
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-06-20",
+              "buy_prem": -0.02,
+              "sell_prem": 3.72,
+              "ret_pct": 10.44,
+              "days": 25
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-10-09",
+              "buy_prem": -1.06,
+              "sell_prem": 4.06,
+              "ret_pct": 22.01,
+              "days": 101
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ]
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.5,
+          "trades": 16,
+          "win_rate": 100.0,
+          "avg_hold_days": 31.1,
+          "avg_trade_ret": 9.59,
+          "strat_ret": 285.42,
+          "strat_ret_gross": 297.96,
+          "bh_ret": 144.84,
+          "excess": 140.57,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2024-04-15",
+              "buy_prem": -0.43,
+              "sell_prem": 4.34,
+              "ret_pct": 43.64,
+              "days": 240
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-06-20",
+              "buy_prem": -0.02,
+              "sell_prem": 3.72,
+              "ret_pct": 10.44,
+              "days": 25
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-12-18",
+              "buy_prem": -1.59,
+              "sell_prem": 7.18,
+              "ret_pct": 30.51,
+              "days": 90
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-28",
+              "buy_prem": -0.06,
+              "sell_prem": 4.32,
+              "ret_pct": 2.54,
+              "days": 12
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-10-09",
+              "buy_prem": -1.06,
+              "sell_prem": 4.06,
+              "ret_pct": 22.01,
+              "days": 101
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-08",
+              "buy_prem": -0.29,
+              "sell_prem": 4.49,
+              "ret_pct": 8.8,
+              "days": 5
+            }
+          ]
+        },
+        {
+          "buy_th": 0.25,
+          "sell_th": 3.0,
+          "trades": 17,
+          "win_rate": 100.0,
+          "avg_hold_days": 27.5,
+          "avg_trade_ret": 8.72,
+          "strat_ret": 281.9,
+          "strat_ret_gross": 295.12,
+          "bh_ret": 144.84,
+          "excess": 137.06,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-08-24",
+              "buy_prem": -0.43,
+              "sell_prem": 3.2,
+              "ret_pct": 21.42,
+              "days": 88
+            },
+            {
+              "buy": "2023-08-25",
+              "sell": "2023-10-25",
+              "buy_prem": -1.18,
+              "sell_prem": 3.26,
+              "ret_pct": 0.09,
+              "days": 37
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-05-23",
+              "buy_prem": -0.02,
+              "sell_prem": 3.05,
+              "ret_pct": 3.46,
+              "days": 6
+            },
+            {
+              "buy": "2024-06-05",
+              "sell": "2024-06-20",
+              "buy_prem": 0.03,
+              "sell_prem": 3.72,
+              "ret_pct": 7.76,
+              "days": 10
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-09-30",
+              "buy_prem": -1.06,
+              "sell_prem": 3.12,
+              "ret_pct": 21.09,
+              "days": 100
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ]
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.25,
+          "trades": 18,
+          "win_rate": 100.0,
+          "avg_hold_days": 26.9,
+          "avg_trade_ret": 8.54,
+          "strat_ret": 303.22,
+          "strat_ret_gross": 318.01,
+          "bh_ret": 144.84,
+          "excess": 158.37,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-10-25",
+              "buy_prem": -0.43,
+              "sell_prem": 3.26,
+              "ret_pct": 16.92,
+              "days": 126
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-06-20",
+              "buy_prem": -0.02,
+              "sell_prem": 3.72,
+              "ret_pct": 10.44,
+              "days": 25
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-10-09",
+              "buy_prem": -1.06,
+              "sell_prem": 4.06,
+              "ret_pct": 22.01,
+              "days": 101
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ]
+        },
+        {
+          "buy_th": 0.5,
+          "sell_th": 3.0,
+          "trades": 20,
+          "win_rate": 100.0,
+          "avg_hold_days": 24.1,
+          "avg_trade_ret": 7.94,
+          "strat_ret": 320.48,
+          "strat_ret_gross": 337.65,
+          "bh_ret": 144.84,
+          "excess": 175.63,
+          "trade_details": [
+            {
+              "buy": "2023-04-17",
+              "sell": "2023-08-24",
+              "buy_prem": -0.43,
+              "sell_prem": 3.2,
+              "ret_pct": 21.42,
+              "days": 88
+            },
+            {
+              "buy": "2023-08-25",
+              "sell": "2023-10-25",
+              "buy_prem": -1.18,
+              "sell_prem": 3.26,
+              "ret_pct": 0.09,
+              "days": 37
+            },
+            {
+              "buy": "2023-11-01",
+              "sell": "2024-04-12",
+              "buy_prem": -0.12,
+              "sell_prem": 3.49,
+              "ret_pct": 26.09,
+              "days": 108
+            },
+            {
+              "buy": "2024-04-23",
+              "sell": "2024-04-30",
+              "buy_prem": 0.21,
+              "sell_prem": 3.69,
+              "ret_pct": 3.15,
+              "days": 5
+            },
+            {
+              "buy": "2024-05-15",
+              "sell": "2024-05-23",
+              "buy_prem": -0.02,
+              "sell_prem": 3.05,
+              "ret_pct": 3.46,
+              "days": 6
+            },
+            {
+              "buy": "2024-05-24",
+              "sell": "2024-06-20",
+              "buy_prem": 0.43,
+              "sell_prem": 3.72,
+              "ret_pct": 8.34,
+              "days": 18
+            },
+            {
+              "buy": "2024-07-31",
+              "sell": "2024-08-01",
+              "buy_prem": 0.34,
+              "sell_prem": 4.94,
+              "ret_pct": 2.51,
+              "days": 1
+            },
+            {
+              "buy": "2024-08-05",
+              "sell": "2024-09-03",
+              "buy_prem": -1.59,
+              "sell_prem": 3.29,
+              "ret_pct": 11.02,
+              "days": 21
+            },
+            {
+              "buy": "2024-09-04",
+              "sell": "2024-12-18",
+              "buy_prem": -0.72,
+              "sell_prem": 7.18,
+              "ret_pct": 22.38,
+              "days": 68
+            },
+            {
+              "buy": "2025-02-28",
+              "sell": "2025-03-03",
+              "buy_prem": -0.09,
+              "sell_prem": 4.82,
+              "ret_pct": 2.14,
+              "days": 1
+            },
+            {
+              "buy": "2025-03-12",
+              "sell": "2025-03-26",
+              "buy_prem": -0.06,
+              "sell_prem": 3.46,
+              "ret_pct": 4.94,
+              "days": 10
+            },
+            {
+              "buy": "2025-03-31",
+              "sell": "2025-04-03",
+              "buy_prem": 0.2,
+              "sell_prem": 4.8,
+              "ret_pct": 0.07,
+              "days": 3
+            },
+            {
+              "buy": "2025-04-07",
+              "sell": "2025-04-08",
+              "buy_prem": -6.45,
+              "sell_prem": 5.13,
+              "ret_pct": 3.52,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-09",
+              "sell": "2025-04-10",
+              "buy_prem": -8.39,
+              "sell_prem": 5.42,
+              "ret_pct": 9.98,
+              "days": 1
+            },
+            {
+              "buy": "2025-04-24",
+              "sell": "2025-05-06",
+              "buy_prem": -0.16,
+              "sell_prem": 3.71,
+              "ret_pct": 4.77,
+              "days": 5
+            },
+            {
+              "buy": "2025-05-12",
+              "sell": "2025-09-30",
+              "buy_prem": -1.06,
+              "sell_prem": 3.12,
+              "ret_pct": 21.09,
+              "days": 100
+            },
+            {
+              "buy": "2025-10-17",
+              "sell": "2025-10-22",
+              "buy_prem": 0.39,
+              "sell_prem": 5.16,
+              "ret_pct": 5.14,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-04",
+              "sell": "2026-03-06",
+              "buy_prem": 0.47,
+              "sell_prem": 4.55,
+              "ret_pct": 2.22,
+              "days": 2
+            },
+            {
+              "buy": "2026-03-23",
+              "sell": "2026-03-26",
+              "buy_prem": -0.36,
+              "sell_prem": 4.3,
+              "ret_pct": 1.93,
+              "days": 3
+            },
+            {
+              "buy": "2026-03-31",
+              "sell": "2026-04-01",
+              "buy_prem": -0.29,
+              "sell_prem": 3.48,
+              "ret_pct": 4.51,
+              "days": 1
+            }
+          ]
+        }
+      ]
+    },
+    "top10_full_by_return": [
+      {
+        "buy_th": 0.5,
+        "sell_th": 3.75,
+        "trades": 14,
+        "win_rate": 100.0,
+        "avg_hold_days": 37.5,
+        "avg_trade_ret": 11.91,
+        "strat_ret": 326.89,
+        "strat_ret_gross": 339.02,
+        "bh_ret": 144.84,
+        "excess": 182.05
+      },
+      {
+        "buy_th": 0.5,
+        "sell_th": 4.0,
+        "trades": 14,
+        "win_rate": 100.0,
+        "avg_hold_days": 37.5,
+        "avg_trade_ret": 11.91,
+        "strat_ret": 326.89,
+        "strat_ret_gross": 339.02,
+        "bh_ret": 144.84,
+        "excess": 182.05
+      },
+      {
+        "buy_th": 0.5,
+        "sell_th": 4.25,
+        "trades": 14,
+        "win_rate": 100.0,
+        "avg_hold_days": 37.6,
+        "avg_trade_ret": 11.9,
+        "strat_ret": 326.68,
+        "strat_ret_gross": 338.8,
+        "bh_ret": 144.84,
+        "excess": 181.83
+      },
+      {
+        "buy_th": 0.5,
+        "sell_th": 3.0,
+        "trades": 20,
+        "win_rate": 100.0,
+        "avg_hold_days": 24.1,
+        "avg_trade_ret": 7.94,
+        "strat_ret": 320.48,
+        "strat_ret_gross": 337.65,
+        "bh_ret": 144.84,
+        "excess": 175.63
+      },
+      {
+        "buy_th": 0.75,
+        "sell_th": 3.0,
+        "trades": 20,
+        "win_rate": 100.0,
+        "avg_hold_days": 24.3,
+        "avg_trade_ret": 7.81,
+        "strat_ret": 309.61,
+        "strat_ret_gross": 326.34,
+        "bh_ret": 144.84,
+        "excess": 164.77
+      },
+      {
+        "buy_th": 0.5,
+        "sell_th": 3.25,
+        "trades": 18,
+        "win_rate": 100.0,
+        "avg_hold_days": 26.9,
+        "avg_trade_ret": 8.54,
+        "strat_ret": 303.22,
+        "strat_ret_gross": 318.01,
+        "bh_ret": 144.84,
+        "excess": 158.37
+      },
+      {
+        "buy_th": 0.75,
+        "sell_th": 3.25,
+        "trades": 18,
+        "win_rate": 100.0,
+        "avg_hold_days": 27.2,
+        "avg_trade_ret": 8.4,
+        "strat_ret": 292.8,
+        "strat_ret_gross": 307.21,
+        "bh_ret": 144.84,
+        "excess": 147.96
+      },
+      {
+        "buy_th": 0.25,
+        "sell_th": 3.75,
+        "trades": 11,
+        "win_rate": 100.0,
+        "avg_hold_days": 47.2,
+        "avg_trade_ret": 14.26,
+        "strat_ret": 289.83,
+        "strat_ret_gross": 298.51,
+        "bh_ret": 144.84,
+        "excess": 144.99
+      },
+      {
+        "buy_th": 0.25,
+        "sell_th": 4.0,
+        "trades": 11,
+        "win_rate": 100.0,
+        "avg_hold_days": 47.2,
+        "avg_trade_ret": 14.26,
+        "strat_ret": 289.83,
+        "strat_ret_gross": 298.51,
+        "bh_ret": 144.84,
+        "excess": 144.99
+      },
+      {
+        "buy_th": 0.25,
+        "sell_th": 4.25,
+        "trades": 11,
+        "win_rate": 100.0,
+        "avg_hold_days": 47.3,
+        "avg_trade_ret": 14.25,
+        "strat_ret": 289.64,
+        "strat_ret_gross": 298.31,
+        "bh_ret": 144.84,
+        "excess": 144.79
+      }
+    ],
+    "expansion_analysis": {
+      "signals_le_2pct": 493,
+      "avg_premium_chg_20d": 0.89,
+      "avg_price_ret_20d": 3.57,
+      "prem_expand_positive_pct": 64.7
+    }
+  }
+]

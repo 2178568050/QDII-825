@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-06-18 14:09:27",
+  "alerts": [
+    {
+      "code": "513390",
+      "name": "513390",
+      "price": 2.496,
+      "price_source": "eastmoney",
+      "premium_pct": 10.33,
+      "premium_source": "eastmoney_etf",
+      "quote_time": "513390",
+      "buy_th": 1.0,
+      "sell_th": 9.25,
+      "signal": "可考虑卖出",
+      "checked_at": "2026-06-18 14:09:27"
+    }
+  ]
+}
